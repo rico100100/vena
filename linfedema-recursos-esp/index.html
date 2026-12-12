@@ -8,7 +8,7 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
             margin: 20px;
-            background-color: #f5f5f5;
+            background-color: var(--vena-bg);
         }
         
         .table-container {
@@ -21,7 +21,7 @@
         }
         
         .table-header {
-            background-color: #2E86AB;
+            background-color: var(--vena-navy);
             color: white;
             padding: 15px 20px;
             margin: 0;
@@ -37,20 +37,20 @@
         }
         
         th {
-            background-color: #2E86AB;
+            background-color: var(--vena-navy);
             color: white;
             padding: 12px;
             text-align: center;
             font-weight: bold;
-            border: 1px solid #2574A0;
+            border: 1px solid var(--vena-accent-hover);
         }
         
         tr:nth-child(odd) {
-            background-color: #E8F4F8;
+            background-color: var(--vena-soft);
         }
         
         tr:nth-child(even) {
-            background-color: #B8DAE8;
+            background-color: var(--vena-border);
         }
         
         td {
@@ -66,7 +66,7 @@
         }
         
         .url-column a {
-            color: #0066cc;
+            color: var(--vena-accent);
             text-decoration: none;
             word-break: break-all;
         }
@@ -79,7 +79,7 @@
         .table-caption {
             background-color: #f8f9fa;
             padding: 15px 20px;
-            border-top: 2px solid #2E86AB;
+            border-top: 2px solid var(--vena-navy);
             font-size: 13px;
             line-height: 1.4;
             color: #333;
@@ -87,7 +87,7 @@
         
         .table-caption h4 {
             margin: 0 0 10px 0;
-            color: #2E86AB;
+            color: var(--vena-navy);
             font-size: 14px;
         }
         
@@ -105,12 +105,14 @@
             }
         }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module vena-reference">
     <div class="table-container">
         <h2 class="table-header">TABLA 168.5 Recursos Útiles para Linfedema en España</h2>
         
-        <table>
+        <div class="vena-table" role="region" aria-label="Tabla de consulta" tabindex="0">
+      <table>
             <thead>
                 <tr>
                     <th style="width: 50%;">Fuente</th>
@@ -176,6 +178,7 @@
                 </tr>
             </tbody>
         </table>
+    </div>
         
         <div class="table-caption">
             <h4>Significado de los Datos Presentados:</h4>

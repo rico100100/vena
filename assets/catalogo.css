@@ -1,0 +1,126 @@
+.catalog {
+  margin: 0;
+  background: var(--vena-bg);
+  color: var(--vena-ink);
+}
+
+.catalog-wrap {
+  width: min(74rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.catalog-header {
+  padding-block: clamp(2.5rem, 9vw, 5rem);
+  background: linear-gradient(120deg, var(--vena-navy), var(--vena-accent-hover));
+  color: white;
+}
+
+.catalog-header h1 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(2.75rem, 9vw, 5.25rem);
+}
+
+.catalog-header p {
+  margin: 0;
+  font-size: clamp(1.05rem, 3vw, 1.4rem);
+  color: #dcecf2;
+}
+
+.catalog-tools {
+  margin-block: 1.5rem 2.25rem;
+}
+
+.catalog-tools label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-weight: 650;
+}
+
+.catalog-tools input {
+  box-sizing: border-box;
+  width: min(100%, 30rem);
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--vena-border);
+  border-radius: 0.65rem;
+  background: var(--vena-surface);
+  color: var(--vena-ink);
+  font-size: 1rem;
+}
+
+.catalog-tools nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.catalog-tools nav a {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--vena-border);
+  border-radius: 2rem;
+  background: var(--vena-surface);
+  color: var(--vena-accent-hover);
+  text-decoration: none;
+}
+
+.catalog-tools nav a:hover {
+  background: var(--vena-hover);
+}
+
+#resource-count {
+  color: var(--vena-muted);
+}
+
+.catalog section {
+  margin-bottom: 2.5rem;
+  scroll-margin-top: 1rem;
+}
+
+.catalog h2 {
+  margin: 0 0 0.85rem;
+  color: var(--vena-navy);
+}
+
+.resource-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 0.7rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.resource-list li {
+  display: flex;
+}
+
+.catalog [hidden] {
+  display: none;
+}
+
+.resource-list a {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 2.5rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--vena-border);
+  border-radius: var(--vena-radius);
+  background: var(--vena-surface);
+  color: var(--vena-navy);
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.resource-list a:hover {
+  border-color: var(--vena-accent);
+  color: var(--vena-accent-hover);
+  box-shadow: var(--vena-shadow);
+}
+
+.resource-list a span {
+  color: var(--vena-accent);
+}

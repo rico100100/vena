@@ -5,24 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Score de Fragilidad</title>
   <style>
-    :root{ --bg:#0f1220; --text:#e6ebff; --muted:#9aa6c8; --accent:#7aa2ff; --accent2:#4ee0d8; --ok:#22c55e; --warn:#ffb020; --danger:#ff6b6b; --radius:18px; --shadow:0 20px 40px rgba(2,6,23,.35); }
     *{box-sizing:border-box}
-    body{margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:#0b0f1e; color:var(--text); line-height:1.45}
+    body{margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:var(--vena-bg); color:var(--vena-ink); line-height:1.45}
     .container{max-width:1200px; margin:36px auto; padding:0 20px}
-    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); box-shadow:var(--shadow)}
-    header.hero{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:24px; background:linear-gradient(180deg, rgba(122,162,255,.12), rgba(78,224,216,.06)); border-top-left-radius:var(--radius); border-top-right-radius:var(--radius)}
-    .title{font-size:clamp(22px,3.4vw,30px)} .subtitle{color:var(--muted); font-size:14px}
+    .card{background:var(--vena-surface); border:1px solid rgba(255,255,255,.06); border-radius:var(--vena-radius); box-shadow:var(--vena-shadow)}
+    header.hero{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding:24px; background:linear-gradient(180deg, rgba(131,210,227,.12), rgba(131,210,227,.06)); border-top-left-radius:var(--vena-radius); border-top-right-radius:var(--vena-radius)}
+    .title{font-size:clamp(22px,3.4vw,30px)} .subtitle{color:var(--vena-muted); font-size:14px}
     .content{padding:20px}
 
     /* actions */
     .actions-top{display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; margin-bottom:10px}
-    button{appearance:none; border:none; cursor:pointer; font-weight:600; letter-spacing:.2px; background:linear-gradient(180deg,#7aa2ff,#6282ff); color:white; padding:10px 14px; border-radius:12px; box-shadow:0 10px 30px rgba(122,162,255,.3)}
-    button.secondary{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03)); color:var(--text); border:1px solid rgba(255,255,255,.08); box-shadow:none}
+    button{appearance:none; border:none; cursor:pointer; font-weight:600; letter-spacing:.2px; background:var(--vena-accent); color:var(--vena-bg); padding:10px 14px; border-radius:12px; box-shadow:0 10px 30px rgba(131,210,227,.3)}
+    button.secondary{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03)); color:var(--vena-ink); border:1px solid rgba(255,255,255,.08); box-shadow:none}
 
     /* chips */
     .cats{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px}
-    .chip{padding:10px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.12); color:var(--muted); cursor:pointer; background:rgba(255,255,255,.04)}
-    .chip.active{color:var(--text); background:linear-gradient(180deg, rgba(122,162,255,.18), rgba(122,162,255,.06)); border-color:rgba(122,162,255,.35)}
+    .chip{padding:10px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.12); color:var(--vena-muted); cursor:pointer; background:rgba(255,255,255,.04)}
+    .chip.active{color:var(--vena-ink); background:linear-gradient(180deg, rgba(131,210,227,.18), rgba(131,210,227,.06)); border-color:rgba(131,210,227,.35)}
 
     /* layout */
     .grid{display:grid; gap:16px}
@@ -31,22 +30,22 @@
 
     .block{background:linear-gradient(160deg, rgba(255,255,255,.03), rgba(255,255,255,.015)); border:1px solid rgba(255,255,255,.06); border-radius:14px; padding:16px}
     h3{margin:0 0 10px; font-size:16px}
-    .muted{color:var(--muted); font-size:12px}
+    .muted{color:var(--vena-muted); font-size:12px}
 
-    input[type="number"], input[type="text"], select{width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.06); color:var(--text)}
+    input[type="number"], input[type="text"], select{width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.06); color:var(--vena-ink)}
     .check{display:flex; align-items:flex-start; gap:10px; border:1px dashed rgba(255,255,255,.08); padding:10px; border-radius:12px; background:rgba(255,255,255,.02); margin:6px 0}
 
-    .result{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px; border-radius:12px; border:1px solid rgba(255,255,255,.08)}
+    .result{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:14px; border-radius:12px; border:1px solid rgba(255,255,255,.08)}
     .pill{padding:6px 10px; border-radius:999px; font-weight:600; border:1px solid rgba(255,255,255,.15)}
     .pill.ok{background:rgba(34,197,94,.12); color:#86efac; border-color:rgba(34,197,94,.35)}
     .pill.warn{background:rgba(255,176,32,.12); color:#ffd89a; border-color:rgba(255,176,32,.35)}
     .pill.danger{background:rgba(255,107,107,.12); color:#ffb3b3; border-color:rgba(255,107,107,.35)}
 
-    .info{margin-top:10px; padding:12px; border:1px solid rgba(255,255,255,.08); border-radius:12px; background:linear-gradient(180deg, rgba(78,224,216,.08), rgba(255,255,255,.02))}
+    .info{margin-top:10px; padding:12px; border:1px solid rgba(255,255,255,.08); border-radius:12px; background:linear-gradient(180deg, rgba(131,210,227,.08), rgba(255,255,255,.02))}
 
-    .biblio{margin-top:24px; padding:16px; border-radius:14px; border:1px solid rgba(255,255,255,.08); background:linear-gradient(180deg, rgba(78,224,216,.08), rgba(255,255,255,.02))}
+    .biblio{margin-top:24px; padding:16px; border-radius:14px; border:1px solid rgba(255,255,255,.08); background:linear-gradient(180deg, rgba(131,210,227,.08), rgba(255,255,255,.02))}
     .biblio h4{margin:0 0 8px; font-size:15px}
-    .biblio ol{margin:6px 0 0 20px}
+    .biblio ol{margin:6px 0 0 20px; overflow-wrap:anywhere}
 
     /* PRINT — blanco y negro limpio */
     @media print{
@@ -60,8 +59,9 @@
       #panels .panel[hidden]{display:none !important}
     }
   </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module vena-dark">
   <div class="container">
     <div class="card">
       <header class="hero">

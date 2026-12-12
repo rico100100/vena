@@ -6,30 +6,23 @@
 <title>Cuestionarios Venosos · Interactivo + Interpretación</title>
 <meta name="color-scheme" content="light dark">
 <style>
-  :root{
-    --bg: radial-gradient(1200px 800px at 20% 10%, rgba(99,102,241,.18), transparent 60%),
-          radial-gradient(900px 600px at 80% 30%, rgba(56,189,248,.18), transparent 60%),
-          linear-gradient(180deg, #0b1020, #0e1329 60%, #0b1020);
-    --card: rgba(255,255,255,.07);
-    --border: rgba(255,255,255,.14);
-    --text: #E8EDF7;
-    --muted: #A9B3C9;
-    --accent: #7DD3FC;
-    --accent2:#A78BFA;
-    --shadow: 0 10px 30px rgba(0,0,0,.35);
-    --radius: 18px;
-    --radius-sm: 12px;
+  body.vena-dark{
+    --bg: var(--vena-bg);
+    --card: var(--vena-surface);
+    --border: var(--vena-border);
+    --text: var(--vena-ink);
+    --muted: var(--vena-muted);
+    --shadow: var(--vena-shadow);
+    --radius: var(--vena-radius);
+    --radius-sm: 0.65rem;
     --ok:#34D399;
     --mid:#F59E0B;
     --bad:#F87171;
   }
-  @supports (color: color(display-p3 1 1 1)){
-    :root{ --text: color(display-p3 .92 .95 .99); --muted: color(display-p3 .69 .73 .82) }
-  }
   *{ box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body{ height: 100%; }
   body{
-    margin:0; background: var(--bg), #0b1020; color: var(--text);
+    margin:0; background: var(--bg); color: var(--text);
     font: 16px/1.45 ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Inter, Arial;
     -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
     padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
@@ -37,9 +30,7 @@
   .wrap{ max-width: 1100px; margin: 28px auto; padding: 0 16px; }
   header.title{ display:flex; align-items:center; justify-content:space-between; gap: 14px; margin-bottom: 14px; flex-wrap: wrap; }
   header.title h1{ margin:0; font-size: clamp(22px, 4vw, 34px);
-    background: linear-gradient(92deg, #fff, #d7ecff 40%, #cbb9ff);
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-    text-shadow: 0 0 18px rgba(125,211,252,.18);
+    color: var(--vena-navy);
   }
   .controls{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
   .select, .btn{
@@ -68,13 +59,13 @@
 
   table{ width:100%; border-collapse: separate; border-spacing:0; }
   th, td{ padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.09); vertical-align: top; font-size: 14px; }
-  thead th{ position: sticky; top: 0; background: rgba(18,24,46,.9); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index:1; }
+  thead th{ position: sticky; top: 0; background: var(--vena-soft); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index:1; }
   tbody tr:hover td{ background: rgba(255,255,255,.03); }
   .muted{ color: var(--muted); }
   .group{ margin: 10px 12px 14px; border: 1px dashed var(--border); border-radius: var(--radius-sm); overflow: hidden; }
   .group h3{ margin:0; padding: 10px 12px; font-size: 14px; text-transform: uppercase;
     border-bottom: 1px dashed var(--border);
-    background: linear-gradient(90deg, rgba(125,211,252,.18), rgba(167,139,250,.16)); }
+    background: var(--vena-soft); }
 
   .note, .abbr, .apa{
     margin-top: 18px; padding: 12px 14px; border-radius: var(--radius);
@@ -105,8 +96,9 @@
     thead th{ background:#fff !important; }
   }
 </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module vena-dark">
   <div class="wrap">
     <header class="title">
       <h1>Cuestionarios Venosos · Interactivo</h1>

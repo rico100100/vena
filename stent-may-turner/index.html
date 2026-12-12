@@ -6,7 +6,7 @@
   <title>Stents Venosos para Síndrome de May-Thurner - Análisis y Comparativa</title>
   <style>
     /* Fuentes */
-    @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto&display=swap');
+
 
     /* Reset básico */
     * {
@@ -15,8 +15,8 @@
 
     body {
       margin: 0;
-      background: #0a0a14;
-      color: #e0e7ff;
+      background: var(--vena-bg);
+      color: var(--vena-ink);
       font-family: 'Roboto', sans-serif;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -27,7 +27,7 @@
     h1, h2 {
       font-family: 'Merriweather', serif;
       font-weight: 700;
-      color: #3ab7ff; /* azul eléctrico */
+      color: var(--vena-accent); /* azul eléctrico */
       margin-bottom: 0.5rem;
       letter-spacing: 0.03em;
     }
@@ -41,7 +41,7 @@
     }
 
     h2 {
-      border-bottom: 2px solid #3ab7ff;
+      border-bottom: 2px solid var(--vena-accent);
       padding-bottom: 0.3rem;
       margin: 2rem 0 1rem 0;
     }
@@ -49,11 +49,11 @@
     /* Contenedor general y visibilidad pages */
     .container {
       max-width: 1000px;
-      background: #121224;
+      background: var(--vena-surface);
       margin: 1.5rem auto 3rem;
-      padding: 2rem 3rem;
+      padding: clamp(1rem, 5vw, 3rem);
       border-radius: 12px;
-      box-shadow: 0 0 20px #3ab7ff88;
+      box-shadow: var(--vena-shadow);
       min-height: 70vh;
       position: relative;
       user-select: text;
@@ -68,8 +68,8 @@
 
     .nav-buttons button {
       background: transparent;
-      border: 2px solid #3ab7ff;
-      color: #3ab7ff;
+      border: 2px solid var(--vena-accent);
+      color: var(--vena-accent);
       font-family: 'Merriweather', serif;
       font-weight: 700;
       font-size: 1rem;
@@ -83,9 +83,9 @@
     }
 
     .nav-buttons button:hover, .nav-buttons button.active {
-      background-color: #3ab7ff;
-      color: #0a0a14;
-      box-shadow: 0 0 15px #3ab7ff;
+      background-color: var(--vena-accent);
+      color: var(--vena-bg);
+      box-shadow: 0 0 15px var(--vena-accent);
     }
 
     /* Tabla base futurista primera página */
@@ -94,13 +94,13 @@
       border-collapse: separate;
       border-spacing: 0 12px;
       font-size: 0.95rem;
-      color: #c9d1ffdd;
+      color: var(--vena-ink);
       user-select: text;
     }
 
     thead tr {
-      background-color: #274760cc;
-      color: #b3d7ff;
+      background-color: var(--vena-soft);
+      color: var(--vena-ink);
       font-family: 'Merriweather', serif;
       font-weight: 700;
       font-size: 1.1rem;
@@ -113,14 +113,14 @@
     }
 
     tbody tr {
-      background-color: #22303d88;
+      background-color: var(--vena-surface);
       border-radius: 12px;
       transition: background-color 0.3s ease, box-shadow 0.3s ease;
       cursor: default;
     }
     tbody tr:hover {
-      background-color: #395870bb;
-      box-shadow: 0 0 15px #3ab7ff88;
+      background-color: var(--vena-hover);
+      box-shadow: 0 0 15px var(--vena-border);
     }
 
     tbody td {
@@ -131,35 +131,35 @@
     }
 
     tbody tr:hover td {
-      border-left: 5px solid #3ab7ff;
+      border-left: 5px solid var(--vena-accent);
     }
 
     /* Enlaces */
     a {
-      color: #3ab7ffcc;
+      color: var(--vena-accent);
       text-decoration: none;
-      border-bottom: 1px dotted #3ab7ffcc;
+      border-bottom: 1px dotted var(--vena-accent);
       transition: color 0.25s ease;
     }
     a:hover {
-      color: #60c9ff;
-      border-bottom: 1px solid #60c9ff;
+      color: var(--vena-accent-hover);
+      border-bottom: 1px solid var(--vena-accent-hover);
     }
 
     /* Notas al pie */
     .footnote {
       font-size: 0.85rem;
-      color: #a0b9ffaa;
+      color: var(--vena-muted);
       margin-top: 1.2rem;
       font-style: italic;
-      border-top: 1px solid #3ab7ff44;
+      border-top: 1px solid var(--vena-border);
       padding-top: 8px;
       user-select: text;
     }
 
     sup {
       font-size: 0.7rem;
-      color: #3ab7ffcc;
+      color: var(--vena-accent);
       cursor: help;
     }
 
@@ -167,14 +167,14 @@
     .bibliography {
       margin-top: 2.5rem;
       font-size: 0.9rem;
-      color: #9abfffcc;
+      color: var(--vena-muted);
       font-family: 'Roboto', sans-serif;
-      border-top: 1.5px solid #3ab7ff55;
+      border-top: 1.5px solid var(--vena-border);
       padding-top: 1rem;
       user-select: text;
     }
     .bibliography h2 {
-      color: #3ab7ffcc;
+      color: var(--vena-accent);
       margin-top: 0;
     }
     .bibliography ol {
@@ -189,14 +189,14 @@
 
     .tabs {
       margin-top: 1.5rem;
-      border-bottom: 2px solid #3ab7ffaa;
+      border-bottom: 2px solid var(--vena-border);
       display: flex;
       gap: 0.3rem;
       user-select: none;
     }
 
     .tab-button {
-      background: #121224cc;
+      background: var(--vena-surface);
       border: none;
       border-top-left-radius: 6px;
       border-top-right-radius: 6px;
@@ -212,7 +212,7 @@
     .tab-button.active,
     .tab-button:hover {
       background: #3ab7ffdd;
-      color: #0a0a14;
+      color: var(--vena-bg);
       box-shadow: 0 5px 10px #3ab7ffbb;
       font-weight: 700;
     }
@@ -241,16 +241,16 @@
     .tab-content tbody tr {
       background-color: #22497aff;
       color: #e0e7ffcc;
-      box-shadow: inset 0 0 10px #3ab7ff88;
+      box-shadow: inset 0 0 10px var(--vena-border);
       border-radius: 8px;
       transition: background-color 0.2s;
       cursor: default;
     }
     .tab-content tbody tr:hover {
-      background-color: #3ab7ffcc;
-      color: #0a0a14;
+      background-color: var(--vena-accent);
+      color: var(--vena-bg);
       font-weight: 600;
-      box-shadow: 0 0 10px #3ab7ffcc;
+      box-shadow: 0 0 10px var(--vena-accent);
     }
     .tab-content td, .tab-content th {
       padding: 10px 12px;
@@ -266,16 +266,16 @@
       width: 7px;
     }
     .tab-content::-webkit-scrollbar-track {
-      background: #0a0a14;
+      background: var(--vena-bg);
     }
     .tab-content::-webkit-scrollbar-thumb {
-      background-color: #3ab7ffcc;
+      background-color: var(--vena-accent);
       border-radius: 10px;
     }
 
     /* Enlaces para casas comerciales */
     .link-button {
-      color: #60c9ff;
+      color: var(--vena-accent-hover);
       font-weight: 700;
       text-decoration: underline;
       cursor: pointer;
@@ -313,14 +313,15 @@
         left: 0;
         font-weight: 600;
         text-transform: uppercase;
-        color: #3ab7ffcc;
+        color: var(--vena-accent);
         font-size: 0.8rem;
       }
     }
 
   </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module vena-dark">
   <div class="nav-buttons" role="navigation" aria-label="Navegación principal entre páginas">
     <button id="btnPage1" class="active" aria-controls="page1" aria-selected="true" tabindex="0">Análisis Profundo</button>
     <button id="btnPage2" aria-controls="page2" aria-selected="false" tabindex="-1">Comparativa Stents</button>
@@ -336,7 +337,8 @@
 
     <h2>Cuadro Detallado: Características y Evidencia del Uso de Stents Venosos en SMT</h2>
 
-    <table aria-label="Características y evidencia del uso de stents venosos en el síndrome de May-Thurner">
+    <div class="vena-table" role="region" aria-label="Tabla comparativa" tabindex="0">
+      <table aria-label="Características y evidencia del uso de stents venosos en el síndrome de May-Thurner">
       <thead>
         <tr>
           <th>Características</th>
@@ -392,6 +394,7 @@
         </tr>
       </tbody>
     </table>
+    </div>
 
     <p class="footnote">
       <sup>1</sup> VCSS: Venous Clinical Severity Score, escala para evaluar gravedad clínica en patología venosa.<br />
@@ -426,6 +429,7 @@
     </div>
 
     <div id="tab1" class="tab-content" role="tabpanel" aria-labelledby="tabBtn1" tabindex="0">
+      <div class="vena-table" role="region" aria-label="Tabla comparativa" tabindex="0">
       <table aria-label="Características técnicas de distintos stents para May Thurner">
         <thead>
           <tr>
@@ -481,8 +485,10 @@
         </tbody>
       </table>
     </div>
+    </div>
 
     <div id="tab2" class="tab-content" role="tabpanel" aria-labelledby="tabBtn2" tabindex="0" style="display:none;">
+      <div class="vena-table" role="region" aria-label="Tabla comparativa" tabindex="0">
       <table aria-label="Aspectos clínicos, precauciones, IFU y contraindicaciones de stents para May Thurner">
         <thead>
           <tr>
@@ -532,8 +538,10 @@
         </tbody>
       </table>
     </div>
+    </div>
 
     <div id="tab3" class="tab-content" role="tabpanel" aria-labelledby="tabBtn3" tabindex="0" style="display:none;">
+      <div class="vena-table" role="region" aria-label="Tabla comparativa" tabindex="0">
       <table aria-label="Material, coste y casas comerciales de stents para May Thurner">
         <thead>
           <tr>
@@ -576,6 +584,7 @@
           </tr>
         </tbody>
       </table>
+    </div>
     </div>
   </section>
 

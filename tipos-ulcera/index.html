@@ -7,14 +7,14 @@
     body {
       font-family: 'Segoe UI', sans-serif;
       margin: 40px;
-      background-color: #f9f9f9;
+      background-color: var(--vena-bg);
       color: #333;
     }
 
     h1 {
       text-align: center;
       font-size: 36px;
-      color: #003366;
+      color: var(--vena-navy);
       margin-bottom: 30px;
     }
 
@@ -26,7 +26,7 @@
     }
 
     th {
-      background-color: #005b96;
+      background-color: var(--vena-navy);
       color: #fff;
       padding: 12px;
       font-size: 16px;
@@ -35,12 +35,12 @@
 
     td {
       padding: 10px;
-      border-bottom: 1px solid #ddd;
+      border-bottom: 1px solid var(--vena-border);
       vertical-align: top;
     }
 
     tr:nth-child(even) {
-      background-color: #f2f2f2;
+      background-color: var(--vena-soft);
     }
 
     strong {
@@ -54,7 +54,7 @@
 
     .leyenda h3 {
       font-size: 18px;
-      color: #003366;
+      color: var(--vena-navy);
     }
 
     .leyenda p {
@@ -66,12 +66,14 @@
       margin-top: 20px;
     }
   </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module vena-reference">
 
   <h1>Tipos de Úlceras</h1>
 
-  <table>
+  <div class="vena-table" role="region" aria-label="Tabla de consulta" tabindex="0">
+      <table>
     <thead>
       <tr>
         <th>Tipo de úlcera</th>
@@ -225,6 +227,7 @@
       </tr>
     </tbody>
   </table>
+    </div>
 
   <div class="leyenda">
     <h3>Leyenda de abreviaturas</h3>

@@ -13,8 +13,8 @@
 
         body {
             font-family: 'Roboto', sans-serif;
-            background: #111827;
-            color: #f3f4f6;
+            background: var(--vena-bg);
+            color: var(--vena-ink);
         }
 
         .container {
@@ -24,7 +24,7 @@
         }
 
         h1, h2, h3 {
-            color: #60a5fa;
+            color: var(--vena-accent);
             text-align: center;
         }
 
@@ -62,19 +62,19 @@
         th, td {
             padding: 15px;
             text-align: left;
-            border-bottom: 1px solid #374151;
+            border-bottom: 1px solid var(--vena-border);
         }
 
         th {
-            background: #1f2937;
+            background: var(--vena-surface);
         }
 
         tr:hover {
-            background: #374151;
+            background: var(--vena-border);
         }
 
         .score-card {
-            background: #1f2937;
+            background: var(--vena-surface);
             border-radius: 20px;
             padding: 30px;
             margin-bottom: 30px;
@@ -86,10 +86,10 @@
         }
 
         .calculator {
-            background: #111827;
+            background: var(--vena-bg);
             padding: 20px;
             border-radius: 15px;
-            border: 2px solid #60a5fa;
+            border: 2px solid var(--vena-accent);
             margin-top: 15px;
         }
 
@@ -103,15 +103,15 @@
             width: 100%;
             padding: 12px;
             border-radius: 10px;
-            border: 1px solid #374151;
+            border: 1px solid var(--vena-border);
             margin-bottom: 15px;
-            background: #1f2937;
-            color: #f3f4f6;
+            background: var(--vena-surface);
+            color: var(--vena-ink);
         }
 
         input:focus, select:focus {
             outline: none;
-            border-color: #60a5fa;
+            border-color: var(--vena-accent);
         }
 
         .btn {
@@ -137,7 +137,7 @@
         }
 
         .bibliography {
-            background: #1f2937;
+            background: var(--vena-surface);
             padding: 20px;
             border-radius: 15px;
             margin-top: 40px;
@@ -149,8 +149,9 @@
             line-height: 1.4;
         }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module vena-dark">
     <div class="container">
         <h1>Escalas de Riesgo de Sangrado en Anticoagulación</h1>
 

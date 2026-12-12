@@ -14,7 +14,7 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, var(--vena-navy) 0%, var(--vena-accent-hover) 100%);
             color: #333;
             min-height: 100vh;
             padding: 20px;
@@ -30,7 +30,7 @@
         }
 
         .header {
-            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            background: linear-gradient(135deg, var(--vena-navy) 0%, var(--vena-navy) 100%);
             color: white;
             padding: 30px;
             text-align: center;
@@ -58,14 +58,14 @@
             background: #f8f9fa;
             border-radius: 12px;
             padding: 25px;
-            border: 1px solid #e9ecef;
+            border: 1px solid var(--vena-border);
         }
 
         .result-panel {
             background: #fff;
             border-radius: 12px;
             padding: 25px;
-            border: 2px solid #e9ecef;
+            border: 2px solid var(--vena-border);
             position: sticky;
             top: 20px;
             height: fit-content;
@@ -73,9 +73,9 @@
 
         .section-title {
             font-size: 1.4rem;
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 20px;
-            border-bottom: 3px solid #3498db;
+            border-bottom: 3px solid var(--vena-accent);
             padding-bottom: 10px;
             font-weight: 600;
         }
@@ -85,12 +85,12 @@
             background: white;
             padding: 20px;
             border-radius: 10px;
-            border: 1px solid #dee2e6;
+            border: 1px solid var(--vena-border);
             box-shadow: 0 2px 5px rgba(0,0,0,0.05);
         }
 
         .form-group h3 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-size: 1.1rem;
             font-weight: 600;
@@ -112,19 +112,19 @@
             display: flex;
             align-items: center;
             padding: 12px;
-            border: 2px solid #e9ecef;
+            border: 2px solid var(--vena-border);
             border-radius: 8px;
             cursor: pointer;
             transition: all 0.3s ease;
         }
 
         .radio-option:hover {
-            border-color: #3498db;
+            border-color: var(--vena-accent);
             background-color: #f8f9fa;
         }
 
         .radio-option.selected {
-            border-color: #3498db;
+            border-color: var(--vena-accent);
             background-color: #e3f2fd;
         }
 
@@ -179,7 +179,7 @@
         }
 
         .recommendation-details h5 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-size: 1.1rem;
         }
@@ -225,7 +225,7 @@
 
         .btn-calculate {
             width: 100%;
-            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            background: linear-gradient(135deg, var(--vena-accent) 0%, #2980b9 100%);
             color: white;
             border: none;
             padding: 15px 30px;
@@ -263,14 +263,14 @@
 
         .abbreviations {
             background: #f8f9fa;
-            border: 1px solid #dee2e6;
+            border: 1px solid var(--vena-border);
             border-radius: 8px;
             padding: 20px;
             margin-top: 30px;
         }
 
         .abbreviations h3 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-size: 1.1rem;
         }
@@ -285,11 +285,11 @@
             padding: 8px;
             background: white;
             border-radius: 5px;
-            border: 1px solid #e9ecef;
+            border: 1px solid var(--vena-border);
         }
 
         .abbreviation-item strong {
-            color: #2c3e50;
+            color: var(--vena-navy);
         }
 
         @media (max-width: 768px) {
@@ -342,8 +342,9 @@
             font-size: 1.2rem;
         }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
     <div class="container">
         <header class="header">
             <h1>Sistema de Evaluación y Selección de Apósitos para Úlceras Cutáneas</h1>

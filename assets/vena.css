@@ -1,0 +1,118 @@
+/* Identidad visual compartida por los módulos de Vena. */
+:root {
+  --vena-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --vena-bg: #f3f6fa;
+  --vena-surface: #fff;
+  --vena-soft: #edf4f8;
+  --vena-hover: #dcecf2;
+  --vena-ink: #17283b;
+  --vena-muted: #526579;
+  --vena-navy: #18344d;
+  --vena-accent: #14657a;
+  --vena-accent-hover: #104e60;
+  --vena-border: #d6e1ea;
+  --vena-radius: 0.875rem;
+  --vena-shadow: 0 1px 2px rgb(23 40 59 / 5%), 0 12px 32px rgb(23 40 59 / 7%);
+}
+
+html {
+  accent-color: var(--vena-accent);
+}
+
+html body,
+body :is(h1, h2, h3, .title, caption, .header__title),
+body :is(button, input, select, textarea) {
+  font-family: var(--vena-font);
+}
+
+body h1 {
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+body :is(h2, h3) {
+  letter-spacing: -0.02em;
+}
+
+body :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid #2899b4;
+  outline-offset: 3px;
+}
+
+.vena-table {
+  overflow-x: auto;
+  margin-block: 1.25rem;
+  border: 1px solid var(--vena-border);
+  border-radius: var(--vena-radius);
+}
+
+.vena-table > table {
+  width: 100%;
+  min-width: 36rem;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.vena-table :is(caption, thead) {
+  background: var(--vena-navy);
+  color: white;
+}
+
+.vena-table :is(th, td) {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--vena-border);
+  vertical-align: top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html, body, body :is(main, .scroll-smooth) {
+    scroll-behavior: auto !important;
+  }
+}
+
+
+.vena-module {
+  --vena-header: linear-gradient(120deg, var(--vena-navy), var(--vena-accent-hover));
+}
+
+.vena-dark {
+  --vena-bg: #101e2b;
+  --vena-surface: #183044;
+  --vena-soft: #203d51;
+  --vena-hover: #28485d;
+  --vena-ink: #edf5fa;
+  --vena-muted: #b6cad8;
+  --vena-navy: #e0eff8;
+  --vena-accent: #83d2e3;
+  --vena-accent-hover: #ace6ef;
+  --vena-border: #426075;
+  --vena-shadow: 0 1px 2px rgb(0 0 0 / 15%), 0 12px 32px rgb(0 0 0 / 20%);
+  color-scheme: dark;
+  accent-color: var(--vena-accent);
+}
+
+.vena-reference {
+  margin: 0;
+  padding: clamp(0.75rem, 2.5vw, 1.5rem);
+  background: var(--vena-bg);
+  color: var(--vena-ink);
+}
+
+.vena-reference > .vena-table {
+  max-width: 76rem;
+  margin-inline: auto;
+  background: var(--vena-surface);
+  box-shadow: var(--vena-shadow);
+}
+
+.vena-reference > h1 {
+  max-width: 76rem;
+  margin: 1rem auto;
+  color: var(--vena-navy);
+  font-size: clamp(1.65rem, 4vw, 2.55rem);
+}

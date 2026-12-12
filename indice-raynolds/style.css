@@ -741,13 +741,13 @@ select.form-control {
 /* Medical Blue Professional Theme */
 :root {
   /* Professional Medical Blue Palette */
-  --primary-blue: #2E86AB;
+  --primary-blue: var(--vena-accent);
   --light-blue: #A6D8EA;
-  --very-light-blue: #EDF7FA;
+  --very-light-blue: var(--vena-soft);
   --white: #ffffff;
-  --very-light-gray: #F8FBFC;
-  --text-dark: #1a365d;
-  --text-medium: #4a5568;
+  --very-light-gray: var(--vena-bg);
+  --text-dark: var(--vena-ink);
+  --text-medium: var(--vena-muted);
   --text-light: #718096;
   --accent-green: #38B2AC;
   --accent-red: #E53E3E;
@@ -923,6 +923,7 @@ body {
 /* Theory Section */
 .theory-content {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--spacing-xl);
 }
 
@@ -941,6 +942,7 @@ body {
 }
 
 .formula-display {
+  overflow-x: auto;
   background-color: var(--white);
   padding: var(--spacing-xl);
   border-radius: var(--radius-md);
@@ -969,6 +971,7 @@ body {
 }
 
 .formula-legend li {
+  overflow-wrap: anywhere;
   padding: var(--spacing-xs) 0;
   font-family: 'Courier New', monospace;
 }
@@ -1649,7 +1652,7 @@ body {
   }
   
   .properties-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   
   .property {

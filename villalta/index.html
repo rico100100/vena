@@ -8,15 +8,15 @@
 <style>
 /* ========= Blue Pro Theme ========= */
 :root{
-  --blue-50:#f0f6ff; --blue-100:#e2eeff; --blue-200:#cfe3ff; --blue-300:#b3d3ff;
-  --blue-400:#80b6ff; --blue-500:#4d9aff; --blue-600:#1e7df5; --blue-700:#0f64d6;
-  --blue-800:#0b4ea8; --blue-900:#0a3e84;
+  --blue-50: var(--vena-soft); --blue-100: var(--vena-hover); --blue-200: var(--vena-border); --blue-300:#b3d3ff;
+  --blue-400:#80b6ff; --blue-500:#4d9aff; --blue-600: var(--vena-accent); --blue-700: var(--vena-accent);
+  --blue-800: var(--vena-accent-hover); --blue-900: var(--vena-navy);
 
-  --bg: linear-gradient(135deg, var(--blue-50) 0%, #ffffff 40%, #f7fbff 100%);
-  --fg: #0b1220;
-  --muted: color-mix(in oklab, var(--fg) 55%, #ffffff 45%);
-  --card: rgba(255,255,255,.85);
-  --border: color-mix(in oklab, var(--blue-900) 10%, #ffffff 90%);
+  --bg: var(--vena-bg);
+  --fg: var(--vena-ink);
+  --muted: var(--vena-muted);
+  --card: var(--vena-surface);
+  --border: var(--vena-border);
 
   --ok:#16a34a; --warn:#f59e0b; --danger:#ef4444; --info: var(--blue-700);
   --ptS:#4d9aff; /* síntomas */
@@ -173,9 +173,16 @@ select, .input{
   }
   .print-pg:after{ counter-increment: page; content: counter(page) }
 }
+
+@media (max-width: 640px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .pill { max-width: 100%; flex-wrap: wrap; border-radius: var(--vena-radius); }
+  .pill input { max-width: 100%; min-width: 0; }
+}
 </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
 <main class="page">
   <!-- Cabecera para PDF -->
   <header class="print-head">

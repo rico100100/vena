@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <style>
         body {
-            background-color: #f8fbff;
+            background-color: var(--vena-bg);
             font-family: 'Segoe UI', Arial, sans-serif;
-            color: #18375f;
+            color: var(--vena-ink);
             margin: 0;
         }
         header {
-            background: linear-gradient(90deg, #1789d4 60%, #84c6ee 100%);
+            background: var(--vena-header);
             color: #fff;
             padding: 40px 0 25px 0;
             text-align: center;
@@ -31,7 +31,7 @@
             padding: 35px 32px 40px 32px;
         }
         .cuadro {
-            background: #e6f0fa;
+            background: var(--vena-soft);
             border: 1px solid #1789d424;
             border-radius: 16px;
             margin-top: 26px;
@@ -39,7 +39,7 @@
             box-shadow: 0 2px 12px rgba(23,137,212,0.08);
         }
         .cuadro h3 {
-            color: #1789d4;
+            color: var(--vena-accent);
             margin-top: 0;
         }
         .tabla-estilizada {
@@ -58,14 +58,14 @@
             text-align: left;
         }
         .tabla-estilizada th {
-            background: #1789d4;
+            background: var(--vena-accent);
             color: #fff;
         }
         .tabla-estilizada tr:not(:first-child) {
-            border-top: 1px solid #cfe6fa;
+            border-top: 1px solid var(--vena-border);
         }
         .footer {
-            background: #1789d4;
+            background: var(--vena-accent);
             color: #fff;
             padding: 18px 0;
             border-radius: 32px 32px 0 0;
@@ -75,7 +75,7 @@
         }
         .algoritmo {
             background: #fffbe9;
-            border: 1.5px dashed #1789d4;
+            border: 1.5px dashed var(--vena-accent);
             padding: 18px;
             border-radius: 14px;
             box-shadow: 0 1px 6px rgba(77,166,255,0.06);
@@ -83,7 +83,7 @@
         }
         .nota-pie {
             font-size: 0.93em;
-            color: #4e779f;
+            color: var(--vena-muted);
             margin-top: 15px;
         }
         .mermaid {
@@ -98,7 +98,7 @@
         }
         .formulario label {
             font-weight: bold;
-            color: #1789d4;
+            color: var(--vena-accent);
         }
         .formulario select, .formulario input {
             margin: 7px 0 17px 0;
@@ -109,7 +109,7 @@
             font-size: 1em;
         }
         .formulario button {
-            background: #1789d4;
+            background: var(--vena-accent);
             color: #fff;
             border: none;
             border-radius: 8px;
@@ -123,10 +123,10 @@
             margin: 18px 0 9px 0;
             padding: 15px 18px;
             background: #e6f8ff;
-            border: 1.4px solid #189ad3;
+            border: 1.4px solid var(--vena-accent);
             border-radius: 9px;
             box-shadow: 0 1px 5px rgba(23,137,212,0.07);
-            color: #156db6;
+            color: var(--vena-accent-hover);
             font-weight: 500;
             font-size: 1.09em;
         }
@@ -135,8 +135,9 @@
         import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
         mermaid.initialize({ startOnLoad: true });
     </script>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
 <header>
     <h1>Trombosis Venosa Profunda</h1>
     <h2>Diagnóstico clínico, criterios, algoritmo y Score de Wells </h2>
@@ -247,7 +248,7 @@
 
     <div class="cuadro">
         <h3>Tabla: Variables clave del Score de Wells</h3>
-        <table class="tabla-estilizada">
+        <div class="vena-table" role="region" aria-label="Tabla de consulta" tabindex="0">          <table class="tabla-estilizada">
             <thead>
                 <tr>
                     <th>Criterio</th>
@@ -265,7 +266,7 @@
                 <tr><td>Venas superficiales colaterales</td><td>1</td></tr>
                 <tr><td>Diagnóstico alternativo más probable</td><td>-2</td></tr>
             </tbody>
-        </table>
+        </table>        </div>
     </div>
 
     <div class="cuadro">

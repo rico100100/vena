@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cuestionario de Síntomas de Varices - VVSymQ</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;600;700&display=swap');
 
         * {
             margin: 0;
@@ -15,7 +14,7 @@
 
         body {
             font-family: 'Roboto', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, var(--vena-accent) 0%, var(--vena-accent-hover) 100%);
             min-height: 100vh;
             color: #333;
             line-height: 1.6;
@@ -39,11 +38,11 @@
         }
 
         .header h1 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             font-size: 2.5rem;
             font-weight: 700;
             margin-bottom: 15px;
-            background: linear-gradient(45deg, #667eea, #764ba2);
+            background: linear-gradient(45deg, var(--vena-accent), var(--vena-accent-hover));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -100,7 +99,7 @@
         .question-group {
             margin-bottom: 35px;
             padding: 30px;
-            background: linear-gradient(145deg, #f8f9fa, #e9ecef);
+            background: linear-gradient(145deg, var(--vena-soft), var(--vena-border));
             border-radius: 15px;
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
             transition: all 0.3s ease;
@@ -111,23 +110,23 @@
         .question-group:hover {
             transform: translateY(-2px);
             box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
-            border-left-color: #667eea;
+            border-left-color: var(--vena-accent);
         }
 
         .question-title {
             font-size: 1.2rem;
             font-weight: 600;
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 20px;
             padding-bottom: 10px;
-            border-bottom: 2px solid #e9ecef;
+            border-bottom: 2px solid var(--vena-border);
             display: flex;
             align-items: center;
         }
 
         .question-title::before {
             content: "●";
-            color: #667eea;
+            color: var(--vena-accent);
             font-size: 1.5rem;
             margin-right: 15px;
         }
@@ -139,17 +138,17 @@
             border-radius: 12px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             transition: all 0.3s ease;
-            border: 1px solid #e9ecef;
+            border: 1px solid var(--vena-border);
         }
 
         .symptom-item:hover {
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-            border-color: #667eea;
+            border-color: var(--vena-accent);
         }
 
         .symptom-label {
             font-weight: 600;
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-size: 1.1rem;
             display: flex;
@@ -185,8 +184,8 @@
         .radio-option label {
             display: block;
             padding: 15px 10px;
-            background: linear-gradient(145deg, #ffffff, #f8f9fa);
-            border: 2px solid #e9ecef;
+            background: linear-gradient(145deg, #ffffff, var(--vena-soft));
+            border: 2px solid var(--vena-border);
             border-radius: 10px;
             text-align: center;
             cursor: pointer;
@@ -197,16 +196,16 @@
         }
 
         .radio-option input[type="radio"]:checked + label {
-            background: linear-gradient(135deg, #667eea, #764ba2);
+            background: linear-gradient(135deg, var(--vena-accent), var(--vena-accent-hover));
             color: white;
-            border-color: #667eea;
+            border-color: var(--vena-accent);
             transform: translateY(-2px);
             box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
         }
 
         .radio-option label:hover {
-            border-color: #667eea;
-            background: linear-gradient(145deg, #f8f9fa, #ffffff);
+            border-color: var(--vena-accent);
+            background: linear-gradient(145deg, var(--vena-soft), #ffffff);
             transform: translateY(-1px);
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
         }
@@ -222,7 +221,7 @@
         .calculate-btn {
             width: 100%;
             padding: 18px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, var(--vena-accent) 0%, var(--vena-accent-hover) 100%);
             color: white;
             border: none;
             border-radius: 15px;
@@ -285,7 +284,7 @@
         }
 
         .footer h4 {
-            color: #2c3e50;
+            color: var(--vena-navy);
             margin-bottom: 15px;
             font-weight: 600;
         }
@@ -334,8 +333,9 @@
         .symptom-item:nth-child(4) { animation-delay: 0.4s; }
         .symptom-item:nth-child(5) { animation-delay: 0.5s; }
     </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module">
     <div class="container">
         <div class="header">
             <h1>CUESTIONARIO VVSymQ®</h1>

@@ -4,22 +4,24 @@
   <meta charset="UTF-8">
   <title>Tabla Completa de Vasculitis y Vasculopatías</title>
   <style>
-    body { font-family: 'Segoe UI', sans-serif; background-color: #f0f8ff; margin: 40px; color: #003366; }
-    h1, h2 { color: #004080; text-align: center; }
+    body { font-family: 'Segoe UI', sans-serif; background-color: var(--vena-bg); margin: 40px; color: var(--vena-ink); }
+    h1, h2 { color: var(--vena-navy); text-align: center; }
     table { width: 95%; margin: 20px auto; border-collapse: collapse; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-    th, td { padding: 12px; border: 1px solid #cce0f5; vertical-align: top; }
-    thead { background-color: #007acc; color: white; }
-    tbody tr:nth-child(even) { background-color: #e6f2ff; }
-    tbody tr:hover { background-color: #d0e7ff; }
-    .bibliografia { margin: 40px 3%; font-size: 0.9em; color: #444; }
-    .subtitulo { color: #004080; font-weight: bold; margin: 30px 3% 10px; }
+    th, td { padding: 12px; border: 1px solid var(--vena-border); vertical-align: top; }
+    thead { background-color: var(--vena-navy); color: white; }
+    tbody tr:nth-child(even) { background-color: var(--vena-soft); }
+    tbody tr:hover { background-color: var(--vena-hover); }
+    .bibliografia { overflow-wrap: anywhere; margin: 40px 3%; font-size: 0.9em; color: #444; }
+    .subtitulo { color: var(--vena-navy); font-weight: bold; margin: 30px 3% 10px; }
   </style>
+  <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body>
+<body class="vena-module vena-reference">
 
 <h1>Resumen Detallado de Vasculitis y Vasculopatías Asociadas</h1>
 
-<table>
+<div class="vena-table" role="region" aria-label="Tabla de consulta" tabindex="0">
+      <table>
   <thead>
     <tr>
       <th>Patología</th>
@@ -90,6 +92,7 @@
     </tr>
   </tbody>
 </table>
+    </div>
 
 <h2 class="subtitulo">Bibliografía (APA 7)</h2>
 <div class="bibliografia">
