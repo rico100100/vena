@@ -34,7 +34,7 @@
         }
 
         .gold-card {
-            background: linear-gradient(135deg, #f59e0b, #d97706);
+            background: linear-gradient(135deg, #99520c, #854509);
             padding: 30px;
             border-radius: 20px;
             margin-bottom: 40px;
@@ -66,11 +66,12 @@
         }
 
         th {
-            background: var(--vena-surface);
+            background: var(--vena-navy);
+            color: var(--vena-on-dark);
         }
 
         tr:hover {
-            background: var(--vena-border);
+            background: var(--vena-hover);
         }
 
         .score-card {
@@ -115,7 +116,7 @@
         }
 
         .btn {
-            background: #2563eb;
+            background: var(--vena-accent);
             color: #fff;
             padding: 12px 25px;
             border: none;
@@ -125,13 +126,14 @@
         }
 
         .btn:hover {
-            background: #1d4ed8;
+            background: var(--vena-accent-hover);
         }
 
         .result {
             margin-top: 15px;
             padding: 15px;
-            background: #065f46;
+            background: #dcfce7;
+            color: #14532d;
             border-radius: 10px;
             display: none;
         }
@@ -151,7 +153,10 @@
     </style>
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="vena-module vena-dark">
+<body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
     <div class="container">
         <h1>Escalas de Riesgo de Sangrado en Anticoagulación</h1>
 
@@ -234,7 +239,7 @@
         </div>
 
         <!-- HAS-BLED Calculator -->
-        <div class="score-card">
+        <div class="score-card vena-panel">
             <h3>Calculadora HAS-BLED</h3>
             <div class="calculator">
                 <label for="hta">Hipertensión:</label>

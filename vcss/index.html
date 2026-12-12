@@ -142,6 +142,9 @@ select, .input{
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
 <body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
 <main class="page">
   <!-- Cabecera para PDF -->
   <header class="print-head">
@@ -157,7 +160,7 @@ select, .input{
     </div>
   </header>
 
-  <header class="card no-print">
+  <header class="card no-print vena-panel">
     <h1>VCSS — Venous Clinical Severity Score</h1>
     <p class="lead">Evalúa los 10 ítems del VCSS (0–3 cada uno; total 0–30). Incluye definiciones rápidas, resumen por extremidad y PDF corporativo con logo.</p>
 
@@ -202,7 +205,7 @@ select, .input{
   </header>
 
   <!-- ===== Núcleo (6) ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab cCore"><span class="dot"></span>Signos y síntomas nucleares</span> <span class="count" id="countCore">0 con puntuación</span></h2>
     <div class="list" id="grpCore">
       <div class="item">
@@ -280,7 +283,7 @@ select, .input{
   </section>
 
   <!-- ===== Úlcera activa (3) ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab cUlcer"><span class="dot"></span>Úlcera venosa activa (si procede)</span> <span class="count" id="countUlc">0 con puntuación</span></h2>
     <div class="list" id="grpUlc">
       <div class="item">
@@ -314,7 +317,7 @@ select, .input{
   </section>
 
   <!-- ===== Compresión (1) ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab cComp"><span class="dot"></span>Compresión (adherencia)</span></h2>
     <div class="item">
       <div class="title">Uso de terapia compresiva
@@ -330,7 +333,7 @@ select, .input{
   </section>
 
   <!-- ===== Recomendaciones ===== -->
-  <section class="card section" id="recSection">
+  <section class="card section vena-panel" id="recSection">
     <h2><span class="tab"><span class="dot" style="background:var(--blue-600)"></span>Cuadro de recomendaciones</span></h2>
     <div id="recBox" class="lead" style="font-size:1rem">
       <p style="margin:.25rem 0 .5rem"><strong>Banda 0–4 (muy baja carga clínica):</strong> educación, higiene cutánea, actividad física regular, control ponderal.</p>
@@ -342,14 +345,14 @@ select, .input{
   </section>
 
   <!-- ===== Resumen por extremidad (para PDF) ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab"><span class="dot" style="background:var(--blue-500)"></span>Resumen del informe (extremidades guardadas)</span></h2>
     <div id="reportTable" class="muted">Todavía no hay miembros guardados. Usa “Guardar miembro en informe”.</div>
     <div class="print-only" id="printNote" style="margin-top:.5rem; font-size:.9rem; opacity:.85">Incluye los miembros guardados en esta sesión y los datos de cabecera.</div>
   </section>
 
   <!-- ===== Referencias / Abreviaturas ===== -->
-  <section class="card section grid">
+  <section class="card section grid vena-panel">
     <div>
       <h2>Abreviaturas</h2>
       <ul class="muted">

@@ -17,7 +17,7 @@
       margin: 0;
       background: var(--vena-bg);
       color: var(--vena-ink);
-      font-family: 'Roboto', sans-serif;
+      font-family: var(--vena-font);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
@@ -25,7 +25,7 @@
     }
 
     h1, h2 {
-      font-family: 'Merriweather', serif;
+      font-family: var(--vena-font);
       font-weight: 700;
       color: var(--vena-accent); /* azul eléctrico */
       margin-bottom: 0.5rem;
@@ -70,7 +70,7 @@
       background: transparent;
       border: 2px solid var(--vena-accent);
       color: var(--vena-accent);
-      font-family: 'Merriweather', serif;
+      font-family: var(--vena-font);
       font-weight: 700;
       font-size: 1rem;
       text-transform: uppercase;
@@ -84,7 +84,7 @@
 
     .nav-buttons button:hover, .nav-buttons button.active {
       background-color: var(--vena-accent);
-      color: var(--vena-bg);
+      color: var(--vena-on-dark);
       box-shadow: 0 0 15px var(--vena-accent);
     }
 
@@ -101,7 +101,7 @@
     thead tr {
       background-color: var(--vena-soft);
       color: var(--vena-ink);
-      font-family: 'Merriweather', serif;
+      font-family: var(--vena-font);
       font-weight: 700;
       font-size: 1.1rem;
     }
@@ -168,7 +168,7 @@
       margin-top: 2.5rem;
       font-size: 0.9rem;
       color: var(--vena-muted);
-      font-family: 'Roboto', sans-serif;
+      font-family: var(--vena-font);
       border-top: 1.5px solid var(--vena-border);
       padding-top: 1rem;
       user-select: text;
@@ -200,10 +200,10 @@
       border: none;
       border-top-left-radius: 6px;
       border-top-right-radius: 6px;
-      color: #6eaeffaa;
+      color: var(--vena-accent);
       padding: 0.6rem 1.2rem;
       cursor: pointer;
-      font-family: 'Merriweather', serif;
+      font-family: var(--vena-font);
       font-weight: 700;
       font-size: 0.9rem;
       transition: background-color 0.3s ease, color 0.3s ease;
@@ -211,19 +211,19 @@
 
     .tab-button.active,
     .tab-button:hover {
-      background: #3ab7ffdd;
-      color: var(--vena-bg);
-      box-shadow: 0 5px 10px #3ab7ffbb;
+      background: var(--vena-accent);
+      color: var(--vena-on-dark);
+      box-shadow: 0 5px 10px var(--vena-border);
       font-weight: 700;
     }
 
     .tab-content {
-      background: #192a46ee;
+      background: var(--vena-soft);
       padding: 1rem 1.2rem;
       border-radius: 0 12px 12px 12px;
-      box-shadow: inset 0 0 15px #3ab7ff33;
+      box-shadow: inset 0 0 15px var(--vena-border);
       margin-top: -2px;
-      color: #c9dbffcc;
+      color: var(--vena-ink);
       max-height: 420px;
       overflow-y: auto;
     }
@@ -232,15 +232,15 @@
       font-size: 0.9rem;
     }
     .tab-content thead tr {
-      background-color: #125aafdd;
+      background-color: var(--vena-soft);
     }
     .tab-content thead th {
       border-radius: 8px 8px 0 0;
       padding: 10px 8px;
     }
     .tab-content tbody tr {
-      background-color: #22497aff;
-      color: #e0e7ffcc;
+      background-color: var(--vena-surface);
+      color: var(--vena-ink);
       box-shadow: inset 0 0 10px var(--vena-border);
       border-radius: 8px;
       transition: background-color 0.2s;
@@ -248,7 +248,7 @@
     }
     .tab-content tbody tr:hover {
       background-color: var(--vena-accent);
-      color: var(--vena-bg);
+      color: var(--vena-on-dark);
       font-weight: 600;
       box-shadow: 0 0 10px var(--vena-accent);
     }
@@ -258,7 +258,7 @@
       border-left: 3px solid transparent;
     }
     .tab-content tbody tr:hover td {
-      border-left: 3px solid #0a95ff;
+      border-left: 3px solid var(--vena-accent);
     }
 
     /* Scroll bar personalizado para pestañas */
@@ -281,7 +281,7 @@
       cursor: pointer;
     }
     .link-button:hover {
-      color: #a7e1ff;
+      color: var(--vena-accent);
     }
 
     /* Responsive para tablas y textos pequeños */
@@ -298,7 +298,7 @@
       tbody tr {
         margin-bottom: 1.2rem;
         border-radius: 12px;
-        background: #22303dbb;
+        background: var(--vena-soft);
         padding: 0.8rem;
       }
       tbody td {
@@ -321,14 +321,17 @@
   </style>
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="vena-module vena-dark">
+<body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
   <div class="nav-buttons" role="navigation" aria-label="Navegación principal entre páginas">
     <button id="btnPage1" class="active" aria-controls="page1" aria-selected="true" tabindex="0">Análisis Profundo</button>
     <button id="btnPage2" aria-controls="page2" aria-selected="false" tabindex="-1">Comparativa Stents</button>
   </div>
 
   <!-- Página 1: Análisis Profundo -->
-  <main id="page1" class="container" tabindex="0">
+  <main id="page1" class="container vena-panel" tabindex="0">
     <h1>Stents Venosos para el Síndrome de May-Thurner (SMT): Análisis Profundo y Evidencia Científica</h1>
 
     <p>
@@ -419,7 +422,7 @@
   </main>
 
   <!-- Página 2: Comparativa stents -->
-  <section id="page2" class="container" tabindex="0" style="display:none;">
+  <section id="page2" class="container vena-panel" tabindex="0" style="display:none;">
     <h1>Comparativa de Stents Evaluados para Síndrome de May-Thurner</h1>
 
     <div class="tabs" role="tablist" aria-label="Secciones del cuadro comparativo">

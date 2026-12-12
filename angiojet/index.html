@@ -27,7 +27,7 @@
         }
 
         header {
-            background: linear-gradient(135deg, var(--vena-navy), var(--vena-accent));
+            background: var(--vena-gradient);
             color: white;
             padding: 30px;
             text-align: center;
@@ -355,7 +355,10 @@
 </head>
 
 <body class="vena-module">
-    <div class="container">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
+    <div class="container vena-panel">
         <header>
             <h1>Sistema de Trombectomía AngioJet™</h1>
             <p class="subtitle">Investigación Completa: Aplicaciones Arteriales y Venosas para Especialistas</p>

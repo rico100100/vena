@@ -265,6 +265,9 @@ select{
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
 <body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
 <main class="page">
   <!-- Visible solo al imprimir -->
   <header class="print-head">
@@ -272,7 +275,7 @@ select{
     <div style="opacity:.85">Generado automáticamente — <span id="printDate"></span></div>
   </header>
 
-  <header class="card no-print">
+  <header class="card no-print vena-panel">
     <h1>Caprini Score (Riesgo de TEV)</h1>
     <p class="lead">Marca los factores aplicables. Se calcula todo al vuelo, con colores por categoría, validación, PDF y recomendaciones automáticas.</p>
     <div class="row" style="margin-top:.35rem">
@@ -302,7 +305,7 @@ select{
   </header>
 
   <!-- ===== Edad ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab c1"><span class="dot"></span>Edad (exclusiva)</span></h2>
     <div class="radio-grid" role="radiogroup" aria-label="Edad">
       <label class="radio"><input type="radio" name="edad" value="0" checked> &lt; 41 años</label>
@@ -313,7 +316,7 @@ select{
   </section>
 
   <!-- ===== 1 punto ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2>
       <span class="tab c1"><span class="dot"></span>Factores — 1 punto</span>
       <span class="count c1" id="count1">0 seleccionados</span>
@@ -345,7 +348,7 @@ select{
   </section>
 
   <!-- ===== Cirugía / inmovilización ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2>
       <span class="tab c2"><span class="dot"></span>Procedimientos e inmovilización</span>
       <span class="count c2" id="count2">0 seleccionados</span>
@@ -371,7 +374,7 @@ select{
   </section>
 
   <!-- ===== 3 puntos ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab c3"><span class="dot"></span>Factores — 3 puntos</span> <span class="count c3" id="count3">0 seleccionados</span></h2>
     <div class="list" id="grp3">
       <label class="item"><span class="cb"><input data-points="3" data-cat="3" type="checkbox"></span><div>Antecedente personal de TVP/EP</div><span class="pts">+3</span></label>
@@ -387,7 +390,7 @@ select{
   </section>
 
   <!-- ===== 5 puntos ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab c5"><span class="dot"></span>Factores — 5 puntos</span> <span class="count c5" id="count5">0 seleccionados</span></h2>
     <div class="list" id="grp5">
       <label class="item"><span class="cb"><input data-points="5" data-cat="5" type="checkbox"></span><div>Accidente cerebrovascular (ACV) &lt; 1 mes</div><span class="pts">+5</span></label>
@@ -399,7 +402,7 @@ select{
   </section>
 
   <!-- ===== Ajustes 2013 ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab cupd"><span class="dot"></span>Ajustes automáticos (2013)</span> <span class="count cupd" id="countUpd">0 seleccionados</span></h2>
     <div class="list" id="grpUpd">
       <label class="item">
@@ -412,7 +415,7 @@ select{
   </section>
 
   <!-- ===== Recomendaciones automáticas ===== -->
-  <section class="card section" id="recSection">
+  <section class="card section vena-panel" id="recSection">
     <h2><span class="tab"><span class="dot" style="background:var(--blue-600)"></span>Cuadro de recomendaciones</span></h2>
     <div id="recBox" class="note">
       <p style="margin:.25rem 0 .5rem"><strong>Riesgo bajo (0–1):</strong> Deambulación temprana y frecuente, hidratación adecuada, educación sobre signos de TEV.</p>
@@ -425,7 +428,7 @@ select{
   </section>
 
   <!-- ===== Interpretación / Abreviaturas ===== -->
-  <section class="card section grid">
+  <section class="card section grid vena-panel">
     <div>
       <h2>Interpretación</h2>
       <ul class="muted" style="margin-top:.25rem">
@@ -452,7 +455,7 @@ select{
     </div>
   </section>
 
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2>Referencias (APA 7)</h2>
     <ol class="muted" style="padding-left:1.1rem; margin-top:.25rem">
       <li>Cronin, M., Dengler, N., Krauss, E. S., Segal, A., Wei, N., Daly, M., Mota, F., &amp; Caprini, J. A. (2019). <em>Completion of the Updated Caprini Risk Assessment Model (2013 Version)</em>. <em>Clinical and Applied Thrombosis/Hemostasis, 25</em>, 1076029619838052. https://doi.org/10.1177/1076029619838052</li>

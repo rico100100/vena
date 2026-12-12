@@ -183,6 +183,9 @@ select, .input{
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
 <body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
 <main class="page">
   <!-- Cabecera para PDF -->
   <header class="print-head">
@@ -190,7 +193,7 @@ select, .input{
     <div style="opacity:.85">Generado automáticamente — <span id="printDate"></span></div>
   </header>
 
-  <header class="card no-print">
+  <header class="card no-print vena-panel">
     <h1>Villalta Severity Score</h1>
     <p class="lead">Evalúa <strong>síntomas (5)</strong> y <strong>signos (6)</strong> en escala 0–3. Calcula automáticamente la puntuación total y la severidad. La presencia de <strong>úlcera venosa activa</strong> clasifica como <strong>severo</strong>.</p>
     <div class="row" style="margin-top:.35rem">
@@ -220,7 +223,7 @@ select, .input{
   </header>
 
   <!-- ===== Síntomas (5) ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab cS"><span class="dot"></span>Síntomas (0–15)</span> <span class="count" id="countS">0 con puntuación</span></h2>
     <div class="list" id="grpS">
       <!-- plantilla de item: data-key define el nombre del grupo -->
@@ -274,7 +277,7 @@ select, .input{
   </section>
 
   <!-- ===== Signos (6) ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab cG"><span class="dot"></span>Signos (0–18)</span> <span class="count" id="countG">0 con puntuación</span></h2>
     <div class="list" id="grpG">
       <div class="item">
@@ -335,7 +338,7 @@ select, .input{
   </section>
 
   <!-- ===== Extra: úlcera activa ===== -->
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2><span class="tab cX"><span class="dot"></span>Condición adicional</span></h2>
     <div class="item">
       <div class="title">Úlcera venosa activa (presente)</div>
@@ -348,7 +351,7 @@ select, .input{
   </section>
 
   <!-- ===== Recomendaciones ===== -->
-  <section class="card section" id="recSection">
+  <section class="card section vena-panel" id="recSection">
     <h2><span class="tab"><span class="dot" style="background:var(--blue-600)"></span>Cuadro de recomendaciones</span></h2>
     <div id="recBox" class="lead" style="font-size:1rem">
       <p style="margin:.25rem 0 .5rem"><strong>Sin PTS (0–4):</strong> Educación, higiene cutánea, actividad física regular y control de factores de riesgo; reevaluar si cambian los síntomas.</p>
@@ -361,7 +364,7 @@ select, .input{
   </section>
 
   <!-- ===== Interpretación / Abreviaturas / Referencias ===== -->
-  <section class="card section grid">
+  <section class="card section grid vena-panel">
     <div>
       <h2>Interpretación</h2>
       <ul class="muted" style="margin-top:.25rem">
@@ -380,7 +383,7 @@ select, .input{
     </div>
   </section>
 
-  <section class="card section">
+  <section class="card section vena-panel">
     <h2>Referencias (APA 7)</h2>
     <ol class="muted" style="padding-left:1.1rem; margin-top:.25rem">
       <li>Kahn, S. R. (2009). Measurement properties of the Villalta scale to define and classify the severity of the post-thrombotic syndrome. <em>Journal of Thrombosis and Haemostasis, 7</em>(5), 884–888. https://doi.org/10.1111/j.1538-7836.2009.03339.x</li>

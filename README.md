@@ -16,6 +16,7 @@ Vena reúne 18 recursos de consulta, escalas, calculadoras y cuestionarios clín
 
 - [`index.html`](index.html) contiene el catálogo. Cada módulo tiene su propio `index.html` y los archivos que necesita.
 - [`assets/vena.css`](assets/vena.css) contiene la paleta, la tipografía y los componentes compartidos. [`assets/catalogo.css`](assets/catalogo.css) y [`assets/catalogo.js`](assets/catalogo.js) dan estilo y búsqueda a la portada.
+- Los 18 módulos comparten la paleta clara y la barra **Volver a Vena**. La portada y la barra usan el mismo degradado. Las tablas anchas se pueden desplazar dentro de su módulo.
 - Para probar el sitio, ejecuta `python3 -m http.server 8000` desde la raíz y abre [localhost:8000](http://localhost:8000/).
 - Para incorporar un módulo, añade su carpeta y enlázalo desde la categoría correspondiente de la portada.
 

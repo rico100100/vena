@@ -14,7 +14,7 @@
 
         body {
             font-family: 'Roboto', sans-serif;
-            background: linear-gradient(135deg, var(--vena-accent) 0%, var(--vena-accent-hover) 100%);
+            background: var(--vena-bg);
             min-height: 100vh;
             color: #333;
             line-height: 1.6;
@@ -336,8 +336,11 @@
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
 <body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
     <div class="container">
-        <div class="header">
+        <div class="header vena-panel">
             <h1>CUESTIONARIO VVSymQ®</h1>
             <h2>Cuestionario de Síntomas de Varices</h2>
             <p>Instrumento de Evaluación de Resultados Reportados por el Paciente</p>

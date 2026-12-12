@@ -8,19 +8,19 @@
     *{box-sizing:border-box}
     body{margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:var(--vena-bg); color:var(--vena-ink); line-height:1.45}
     .container{max-width:1200px; margin:36px auto; padding:0 20px}
-    .card{background:var(--vena-surface); border:1px solid rgba(255,255,255,.06); border-radius:var(--vena-radius); box-shadow:var(--vena-shadow)}
+    .card{background:var(--vena-surface); border:1px solid var(--vena-border); border-radius:var(--vena-radius); box-shadow:var(--vena-shadow)}
     header.hero{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding:24px; background:linear-gradient(180deg, rgba(131,210,227,.12), rgba(131,210,227,.06)); border-top-left-radius:var(--vena-radius); border-top-right-radius:var(--vena-radius)}
     .title{font-size:clamp(22px,3.4vw,30px)} .subtitle{color:var(--vena-muted); font-size:14px}
     .content{padding:20px}
 
     /* actions */
     .actions-top{display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; margin-bottom:10px}
-    button{appearance:none; border:none; cursor:pointer; font-weight:600; letter-spacing:.2px; background:var(--vena-accent); color:var(--vena-bg); padding:10px 14px; border-radius:12px; box-shadow:0 10px 30px rgba(131,210,227,.3)}
-    button.secondary{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03)); color:var(--vena-ink); border:1px solid rgba(255,255,255,.08); box-shadow:none}
+    button{appearance:none; border:none; cursor:pointer; font-weight:600; letter-spacing:.2px; background:var(--vena-accent); color:var(--vena-on-dark); padding:10px 14px; border-radius:12px; box-shadow:0 10px 30px rgba(131,210,227,.3)}
+    button.secondary{background:linear-gradient(180deg, var(--vena-surface), var(--vena-surface)); color:var(--vena-ink); border:1px solid var(--vena-border); box-shadow:none}
 
     /* chips */
     .cats{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px}
-    .chip{padding:10px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.12); color:var(--vena-muted); cursor:pointer; background:rgba(255,255,255,.04)}
+    .chip{padding:10px 14px; border-radius:999px; border:1px solid var(--vena-border); color:var(--vena-muted); cursor:pointer; background:var(--vena-soft)}
     .chip.active{color:var(--vena-ink); background:linear-gradient(180deg, rgba(131,210,227,.18), rgba(131,210,227,.06)); border-color:rgba(131,210,227,.35)}
 
     /* layout */
@@ -28,22 +28,22 @@
     .cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
     @media(max-width:900px){.cols-2{grid-template-columns:1fr}}
 
-    .block{background:linear-gradient(160deg, rgba(255,255,255,.03), rgba(255,255,255,.015)); border:1px solid rgba(255,255,255,.06); border-radius:14px; padding:16px}
+    .block{background:linear-gradient(160deg, var(--vena-surface), var(--vena-soft)); border:1px solid var(--vena-border); border-radius:14px; padding:16px}
     h3{margin:0 0 10px; font-size:16px}
     .muted{color:var(--vena-muted); font-size:12px}
 
-    input[type="number"], input[type="text"], select{width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.06); color:var(--vena-ink)}
-    .check{display:flex; align-items:flex-start; gap:10px; border:1px dashed rgba(255,255,255,.08); padding:10px; border-radius:12px; background:rgba(255,255,255,.02); margin:6px 0}
+    input[type="number"], input[type="text"], select{width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--vena-border); background:var(--vena-surface); color:var(--vena-ink)}
+    .check{display:flex; align-items:flex-start; gap:10px; border:1px dashed var(--vena-border); padding:10px; border-radius:12px; background:var(--vena-surface); margin:6px 0}
 
-    .result{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:14px; border-radius:12px; border:1px solid rgba(255,255,255,.08)}
-    .pill{padding:6px 10px; border-radius:999px; font-weight:600; border:1px solid rgba(255,255,255,.15)}
-    .pill.ok{background:rgba(34,197,94,.12); color:#86efac; border-color:rgba(34,197,94,.35)}
-    .pill.warn{background:rgba(255,176,32,.12); color:#ffd89a; border-color:rgba(255,176,32,.35)}
-    .pill.danger{background:rgba(255,107,107,.12); color:#ffb3b3; border-color:rgba(255,107,107,.35)}
+    .result{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:14px; border-radius:12px; border:1px solid var(--vena-border)}
+    .pill{padding:6px 10px; border-radius:999px; font-weight:600; border:1px solid var(--vena-border)}
+    .pill.ok{background:rgba(34,197,94,.12); color:#166534; border-color:rgba(34,197,94,.35)}
+    .pill.warn{background:rgba(255,176,32,.12); color:#854d0e; border-color:rgba(255,176,32,.35)}
+    .pill.danger{background:rgba(255,107,107,.12); color:#991b1b; border-color:rgba(255,107,107,.35)}
 
-    .info{margin-top:10px; padding:12px; border:1px solid rgba(255,255,255,.08); border-radius:12px; background:linear-gradient(180deg, rgba(131,210,227,.08), rgba(255,255,255,.02))}
+    .info{margin-top:10px; padding:12px; border:1px solid var(--vena-border); border-radius:12px; background:linear-gradient(180deg, rgba(131,210,227,.08), var(--vena-surface))}
 
-    .biblio{margin-top:24px; padding:16px; border-radius:14px; border:1px solid rgba(255,255,255,.08); background:linear-gradient(180deg, rgba(131,210,227,.08), rgba(255,255,255,.02))}
+    .biblio{margin-top:24px; padding:16px; border-radius:14px; border:1px solid var(--vena-border); background:linear-gradient(180deg, rgba(131,210,227,.08), var(--vena-surface))}
     .biblio h4{margin:0 0 8px; font-size:15px}
     .biblio ol{margin:6px 0 0 20px; overflow-wrap:anywhere}
 
@@ -61,12 +61,15 @@
   </style>
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="vena-module vena-dark">
+<body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
   <div class="container">
-    <div class="card">
+    <div class="card vena-panel">
       <header class="hero">
         <div>
-          <div class="title">Score de Fragilidad</div>
+          <h1 class="title" style="margin:0">Score de Fragilidad</h1>
           <div class="subtitle">Calculadora clínica interactiva (mFI‑5 por defecto)</div>
         </div>
         <div class="muted">v3.3</div>

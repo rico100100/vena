@@ -22,7 +22,7 @@
             padding: 40px;
             background-color: #ffffff;
             border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            box-shadow: var(--vena-shadow);
         }
 
         header {
@@ -131,7 +131,10 @@
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
 <body class="vena-module">
-<div class="container">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
+<div class="container vena-panel">
 <header>
 <p>Originalien</p>
 <h1>Gestión de aneurismas venosos y sus opciones de tratamiento en cirugía vascular</h1>

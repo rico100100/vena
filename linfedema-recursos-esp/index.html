@@ -16,8 +16,8 @@
             border-radius: 8px;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
             overflow: hidden;
-            max-width: 1200px;
-            margin: 0 auto;
+            width: min(74rem, calc(100% - 2rem));
+            margin: 1.5rem auto;
         }
         
         .table-header {
@@ -108,8 +108,11 @@
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
 <body class="vena-module vena-reference">
-    <div class="table-container">
-        <h2 class="table-header">TABLA 168.5 Recursos Útiles para Linfedema en España</h2>
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
+    <div class="table-container vena-panel">
+        <h1 class="table-header">TABLA 168.5 Recursos Útiles para Linfedema en España</h1>
         
         <div class="vena-table" role="region" aria-label="Tabla de consulta" tabindex="0">
       <table>

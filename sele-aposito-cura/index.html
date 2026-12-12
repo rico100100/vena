@@ -14,15 +14,14 @@
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            background: linear-gradient(135deg, var(--vena-navy) 0%, var(--vena-accent-hover) 100%);
+            background: var(--vena-bg);
             color: #333;
             min-height: 100vh;
-            padding: 20px;
         }
 
         .container {
-            max-width: 1200px;
-            margin: 0 auto;
+            width: min(74rem, calc(100% - 2rem));
+            margin: 1.5rem auto;
             background: white;
             border-radius: 15px;
             box-shadow: 0 15px 35px rgba(0,0,0,0.1);
@@ -30,7 +29,7 @@
         }
 
         .header {
-            background: linear-gradient(135deg, var(--vena-navy) 0%, var(--vena-navy) 100%);
+            background: var(--vena-gradient);
             color: white;
             padding: 30px;
             text-align: center;
@@ -225,7 +224,7 @@
 
         .btn-calculate {
             width: 100%;
-            background: linear-gradient(135deg, var(--vena-accent) 0%, #2980b9 100%);
+            background: var(--vena-gradient);
             color: white;
             border: none;
             padding: 15px 30px;
@@ -345,7 +344,10 @@
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
 <body class="vena-module">
-    <div class="container">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
+    <div class="container vena-panel">
         <header class="header">
             <h1>Sistema de Evaluación y Selección de Apósitos para Úlceras Cutáneas</h1>
             <p>Herramienta clínica basada en evidencia científica para la selección óptima de apósitos</p>

@@ -6,7 +6,7 @@
 <title>Cuestionarios Venosos · Interactivo + Interpretación</title>
 <meta name="color-scheme" content="light dark">
 <style>
-  body.vena-dark{
+  body.vena-module{
     --bg: var(--vena-bg);
     --card: var(--vena-surface);
     --border: var(--vena-border);
@@ -15,9 +15,9 @@
     --shadow: var(--vena-shadow);
     --radius: var(--vena-radius);
     --radius-sm: 0.65rem;
-    --ok:#34D399;
-    --mid:#F59E0B;
-    --bad:#F87171;
+    --ok:#166534;
+    --mid:#854d0e;
+    --bad:#991b1b;
   }
   *{ box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body{ height: 100%; }
@@ -50,17 +50,17 @@
   }
   .card header{ display:flex; align-items:center; justify-content:space-between; gap:10px;
     padding: 12px 14px; border-bottom: 1px solid var(--border);
-    background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02));
+    background: linear-gradient(180deg, var(--vena-soft), var(--vena-surface));
   }
   .card header h2{ margin:0; font-size: 16px; letter-spacing:.3px; }
   .score{ display:flex; gap:10px; align-items:center; }
   .score .val{ font-weight: 800; font-size: 18px; padding:4px 10px; border-radius: 10px;
-    border: 1px solid var(--border); background: rgba(0,0,0,.15); }
+    border: 1px solid var(--border); background: var(--vena-soft); }
 
   table{ width:100%; border-collapse: separate; border-spacing:0; }
-  th, td{ padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.09); vertical-align: top; font-size: 14px; }
+  th, td{ padding: 10px 12px; border-bottom: 1px solid var(--vena-border); vertical-align: top; font-size: 14px; }
   thead th{ position: sticky; top: 0; background: var(--vena-soft); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index:1; }
-  tbody tr:hover td{ background: rgba(255,255,255,.03); }
+  tbody tr:hover td{ background: var(--vena-soft); }
   .muted{ color: var(--muted); }
   .group{ margin: 10px 12px 14px; border: 1px dashed var(--border); border-radius: var(--radius-sm); overflow: hidden; }
   .group h3{ margin:0; padding: 10px 12px; font-size: 14px; text-transform: uppercase;
@@ -77,7 +77,7 @@
 
   .interpret{
     margin: 0 12px 14px; padding: 12px 14px; border:1px solid var(--border);
-    border-radius: var(--radius-sm); background: rgba(255,255,255,.06);
+    border-radius: var(--radius-sm); background: var(--vena-soft);
   }
   .tag{ display:inline-block; font-size:12px; padding: 2px 8px; border-radius: 999px; border:1px solid var(--border); margin-left:8px; }
   .g{ color: var(--ok); border-color: rgba(52,211,153,.45); }
@@ -98,7 +98,10 @@
 </style>
   <link rel="stylesheet" href="../assets/vena.css">
 </head>
-<body class="vena-module vena-dark">
+<body class="vena-module">
+  <nav class="vena-module-bar" aria-label="Biblioteca Vena">
+    <a href="../index.html"><span aria-hidden="true">←</span> Volver a Vena</a>
+  </nav>
   <div class="wrap">
     <header class="title">
       <h1>Cuestionarios Venosos · Interactivo</h1>
@@ -115,7 +118,7 @@
     </header>
 
     <!-- VVSymQ -->
-    <section id="card-vvsymq" class="card">
+    <section id="card-vvsymq" class="card vena-panel">
       <header>
         <h2>VVSymQ · Varicose Vein Symptom Questionnaire</h2>
         <div class="score">Puntuación (0–25): <span class="val" id="score-vvsymq">0</span></div>
@@ -191,7 +194,7 @@
     </section>
 
     <!-- AVVQ -->
-    <section id="card-avvq" class="card hidden">
+    <section id="card-avvq" class="card hidden vena-panel">
       <header>
         <h2>AVVQ · Aberdeen Varicose Vein Questionnaire</h2>
         <div class="score">Índice 0–100: <span class="val" id="score-avvq">0.0</span></div>
@@ -211,7 +214,7 @@
     </section>
 
     <!-- CIVIQ-20 -->
-    <section id="card-civiq" class="card hidden">
+    <section id="card-civiq" class="card hidden vena-panel">
       <header>
         <h2>CIVIQ‑20 · Chronic Venous Insufficiency Quality of Life</h2>
         <div class="score">Índice 0–100: <span class="val" id="score-civiq">0.0</span></div>
